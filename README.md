@@ -2,14 +2,14 @@
 
 # Pelagica · 远洋观察手册
 
-**[▶ 在线观看 · Watch the film](https://brouselee.github.io/Pelagica-Demo/?zh)**　 ·　 **[Watch in English](https://brouselee.github.io/Pelagica-Demo/?en)**　 ·　 **[Windows x64 试玩 · Play](https://github.com/BrouseLee/Pelagica-Demo/releases/download/v1.2.0/Pelagica-Windows-x64-1.2.zip)**
+**[▶ 在线观看 · Watch the film](https://brouselee.github.io/Pelagica-Demo/?zh)**　 ·　 **[Watch in English](https://brouselee.github.io/Pelagica-Demo/?en)**　 ·　 **[Windows x64 试玩 · Play](https://github.com/BrouseLee/Pelagica-Demo/releases/download/v1.3.1/Pelagica-Windows-x64-1.3.1.zip)**
 
 [![跟随长尾鲨进入沙丁鱼群，点击播放影片 · Click to watch Pelagica](docs/stills/shoal.jpg)](https://brouselee.github.io/Pelagica-Demo/)
 
 *点击封面，直接在浏览器播放。中英文各有一部完整影片，切换语言时保留播放进度。*  
 *Click the cover to watch in your browser. Switch between the Chinese and English films without losing your place.*
 
-**02:15**　 ·　 Unity 6　 ·　 [1080p 中文下载](https://github.com/BrouseLee/Pelagica-Demo/releases/download/v1.2.0/Pelagica-ZH.mp4) · [1080p English film](https://github.com/BrouseLee/Pelagica-Demo/releases/download/v1.2.0/Pelagica-EN.mp4)　 ·　 [操作说明 / Controls](https://github.com/BrouseLee/Pelagica-Demo/releases/latest)
+**02:29**　 ·　 Unity 6　 ·　 [1080p 中文下载](https://github.com/BrouseLee/Pelagica-Demo/releases/download/v1.3.1/Pelagica-ZH.mp4) · [1080p English film](https://github.com/BrouseLee/Pelagica-Demo/releases/download/v1.3.1/Pelagica-EN.mp4)　 ·　 [操作说明 / Controls](https://github.com/BrouseLee/Pelagica-Demo/releases/latest)
 
 </div>
 
@@ -46,6 +46,18 @@ Will a trail of bubbles send a thresher shark away? Why does a turtle barely bre
 - **绘制与判定 / Rendering and interaction**　GPU 根据距离选择三档模型细节，批量绘制鱼群。每条鱼保留固定编号，CPU 异步读取状态，判定尾击、眩晕和进食。  
   Indirect instancing draws three levels of detail. Stable fish IDs and asynchronous readback let the CPU resolve strikes, stunned prey and feeding.
 
+## 水下摄影 · Underwater photography
+
+[从 01:56 看中文演示](https://brouselee.github.io/Pelagica-Demo/?zh&chapter=camera) · [Start the English camera demo at 01:56](https://brouselee.github.io/Pelagica-Demo/?en&chapter=camera)
+
+| 举机拍摄 · Raise the camera | 拉远取景 · Zoom out |
+| :--- | :--- |
+| ![相机背屏观察蝠鲼](docs/stills/camera-zh.jpg) | ![Wide view of the feeding rays](docs/stills/framing-en.jpg) |
+
+按鼠标**右键**举起或放下防水相机。背屏初始放大约 **2.10×**。向下滚动鼠标滚轮，平滑缩回 **1.00×**，按**左键**拍照。手和机身不会出现在照片里。
+
+**Right-click** to raise or lower the underwater camera. Scroll from **2.10×** back to **1.00×** to fit more of the scene on the rear display. **Left-click** to take a photo without the hands or camera in the frame.
+
 ## 带回一组照片 · Your dive exhibition
 
 ![游戏影展，照片左侧展示，右侧显示物种与行为说明](docs/stills/exhibit-zh.jpg)
@@ -56,9 +68,9 @@ Photographs record the visible subject and its behaviour at that moment. Take up
 
 ## 开始体验 · Getting started
 
-完整解压 [Windows 试玩包](https://github.com/BrouseLee/Pelagica-Demo/releases/download/v1.2.0/Pelagica-Windows-x64-1.2.zip)，运行 **Pelagica.exe**。按 **1–6** 切换观察点，**WASD** 游动，**Q / E** 下潜或上浮，**空格** 屏息，**鼠标左键** 拍照，**Esc** 暂停或结束，**L** 切换语言。无需头显、Unity 或 Blender。
+完整解压 [Windows 试玩包](https://github.com/BrouseLee/Pelagica-Demo/releases/download/v1.3.1/Pelagica-Windows-x64-1.3.1.zip)，运行 **Pelagica.exe**。按 **1–6** 切换观察点，**WASD** 游动，**Q / E** 下潜或上浮，按住 **空格** 最多屏息 20 秒，**鼠标左键** 拍照，**Esc** 暂停或结束，**L** 切换语言，**F11** 切换全屏。无需头显、Unity 或 Blender。
 
-Extract the full ZIP and run **Pelagica.exe**. Use **1–6** for dive sites, **WASD** to swim, **Q / E** to descend or ascend, **Space** to hold your breath, **left click** for photos and **Esc** to pause or finish. Use **L** to change the language. No headset, Unity or Blender required.
+Extract the full ZIP and run **Pelagica.exe**. Use **1–6** for dive sites, **WASD** to swim, **Q / E** to descend or ascend, **Space** to hold your breath for up to 20 seconds, **left click** for photos and **Esc** to pause or finish. Use **L** to change the language and **F11** for fullscreen. No headset, Unity or Blender required.
 
 > 这是科普模拟。双鲨配合和时间尺度经过简化。影片包含慢动作、跟拍和专门的水线镜头。浏览器可观看影片，互动试玩需要 Windows x64 和支持计算着色器的显卡。  
 > This educational simulation simplifies hunting coordination and time. The film includes slow motion, tracking shots and a custom waterline. Watch in a browser or play on Windows x64 with a compute-capable GPU.
