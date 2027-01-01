@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pelagica — 远洋观察手册 · Ocean Field Guide</title>
+<meta name="description" content="Dive into a shoal of 20,000 sardines. Watch the Unity film and explore the Windows demo. 走进两万条沙丁鱼组成的鱼群。">
+<meta property="og:image" content="https://brouselee.github.io/Pelagica-Demo/stills/shoal.jpg">
+<style>
+:root{color-scheme:dark;--mint:#98f2d9;--fog:#b5cdd4;--edge:#22404b;--bg:#041721}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:#effafd;font:16px/1.7 "Segoe UI","Microsoft YaHei",sans-serif}main,nav,footer{width:min(1190px,91%);margin:auto}
+nav,footer,.row{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}nav{padding:22px 0;border-bottom:1px solid var(--edge)}
+a,button{color:var(--mint);text-decoration:none;cursor:pointer}button{border:0;background:none;padding:0;text-align:left;font:inherit}a:hover{text-decoration:underline}button:hover,button[aria-pressed=true]{color:white}
+.name{font:bold 12px/1.3 "Segoe UI",sans-serif;letter-spacing:.21em;display:flex;gap:12px;align-items:center}
+svg{width:46px;fill:none;stroke:var(--mint);stroke-width:1.6}
+nav button,nav a{font-size:14px}nav button[aria-pressed=true]{border-bottom:2px solid var(--mint)}nav .row{gap:19px}
+header{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;margin:34px 0 28px}
+h1,h2,h3,p{margin:0}h1{font:normal clamp(52px,6.1vw,84px)/1.12 Georgia,serif;letter-spacing:-.06em}h1 small{font:400 clamp(16px,1.6vw,23px) "Microsoft YaHei",sans-serif;letter-spacing:.13em;margin-left:1em;color:var(--mint)}
+p{color:var(--fog);margin-top:12px;max-width:78ch}.download{display:inline-flex;background:var(--mint);border-radius:4px;padding:12px 19px;color:#032c32;font-weight:650;font-size:15px;gap:20px}
+.viewer{display:grid;grid-template-columns:minmax(0,3.22fr) minmax(237px,1fr);background:#0a2632;align-items:center}
+video{width:100%;aspect-ratio:16/9;display:block;background:#00121c;object-fit:contain}
+aside{padding:15px 22px}aside b,.kicker{color:var(--mint);display:block;font-size:12px;letter-spacing:.17em;font-weight:600}aside b{margin:3px 0 14px}
+aside button{display:flex;align-items:center;gap:15px;border-top:1px solid var(--edge);width:100%;font-size:14px;line-height:1.35;color:#c1d3da;padding:clamp(8px,1.07vw,15px) 0}
+time{font-size:13px;font-variant-numeric:tabular-nums;color:#8aadb8}button.active,button.active time{color:var(--mint);font-weight:650}
+.meta{margin-top:13px;color:#92b0bc;font-size:14px}
+section{margin:74px 0}h2{margin-top:8px;line-height:1.35;font-size:clamp(24px,3vw,36px);font-weight:500}
+.gallery{display:grid;grid-template-columns:1fr 1fr;gap:36px 28px;margin:28px 0}
+img{width:100%;height:auto;display:block;aspect-ratio:16/9;object-fit:cover}article h3{font-size:20px;margin-top:13px;font-weight:550}article p{margin-top:4px;font-size:15px}
+.tech{border-top:1px solid var(--edge);padding-top:38px;display:grid;grid-template-columns:1fr 1.35fr;gap:35px}.tech p:first-child{margin-top:0}
+footer{border-top:1px solid var(--edge);padding:24px 0 45px;font-size:14px;color:var(--fog)}
+:lang(zh) [lang=en],html[lang=en] [lang=zh-CN]{display:none}
+@media(max-width:950px){.viewer{grid-template-columns:1fr}aside{display:grid;grid-template-columns:1fr 1fr;column-gap:22px}aside b{grid-column:1/-1}aside button{padding:11px 0}.tech{grid-template-columns:1fr}}
+@media(max-width:660px){nav{padding:14px 0}nav .row{gap:10px}nav a{display:none}.gallery{grid-template-columns:1fr}header{margin-top:24px;gap:16px}header p{font-size:15px}.download{padding:8px 13px}h1 small{display:block;margin:10px 0 0}aside{column-gap:10px;padding:12px}aside button{font-size:12px;gap:6px}time{font-size:11px}.tech,section{margin:48px 0}}
+</style></head>
+<body><nav><div class="name"><svg viewBox="0 0 54 26" aria-hidden="true"><path d="M1 15Q10 3 25 12T53 9M1 21Q10 9 25 18T53 15M25 12L33 2 35 14"/></svg>PELAGICA</div><div class="row"><a href="https://github.com/BrouseLee/Pelagica-Demo">GitHub ↗</a><button id="zh" aria-pressed="true">简体中文</button><button id="en" aria-pressed="false">English</button></div></nav>
+<main>
+<header><div><h1>Pelagica<small><span lang="zh-CN">远洋观察手册</span><span lang="en">Ocean Field Guide</span></small></h1><p><span lang="zh-CN">屏住呼吸，等长尾鲨游近。再跟着它，钻进两万条沙丁鱼组成的鱼群。</span><span lang="en">Hold your breath as a thresher draws near. Follow it into a shoal of 20,000 sardines.</span></p></div>
+<a class="download" href="https://github.com/BrouseLee/Pelagica-Demo/releases/download/v1.1.0/Pelagica-Windows-x64-1.1.zip"><span lang="zh-CN">下载 Windows 试玩版</span><span lang="en">Get the Windows demo</span> <span>↓</span></a></header>
+<div class="viewer" id="watch"><video controls playsinline preload="metadata" poster="stills/shoal.jpg" src="film.mp4" aria-label="Pelagica · Unity simulation film"><track kind="subtitles" srclang="en" label="English" src="en.vtt"></video>
+<aside><b><span lang="zh-CN">影片章节</span><span lang="en">CHAPTERS</span>　/　02:15</b><button data-t="0"><time>00:00</time><span lang="zh-CN">浅礁相遇</span><span lang="en">Reef encounters</span></button>
+<button data-t="15.1"><time>00:15</time><span lang="zh-CN">屏息与气泡</span><span lang="en">Breath and bubbles</span></button>
+<button data-t="24.5"><time>00:24</time><span lang="zh-CN">海龟换气</span><span lang="en">A turtle surfaces</span></button>
+<button data-t="44.3"><time>00:44</time><span lang="zh-CN">单鲨捕猎</span><span lang="en">A solo hunt</span></button>
+<button data-t="70.8"><time>01:10</time><span lang="zh-CN">过顶甩尾</span><span lang="en">Overhead strike</span></button>
+<button data-t="81.3"><time>01:21</time><span lang="zh-CN">双鲨与鱼群</span><span lang="en">Two hunters</span></button>
+<button data-t="94.83"><time>01:34</time><span lang="zh-CN">鱼群内部</span><span lang="en">Inside the shoal</span></button>
+<button data-t="104.43"><time>01:44</time><span lang="zh-CN">蝠鲼进食</span><span lang="en">Feeding rays</span></button>
+<button data-t="116.13"><time>01:56</time><span lang="zh-CN">潜水影展</span><span lang="en">Photo exhibition</span></button></aside></div>
+<div class="row meta"><span>UNITY 6　 /　720p　 /　<span lang="zh-CN">游戏实录与模拟镜头</span><span lang="en">Gameplay & simulation footage</span></span><a href="https://github.com/BrouseLee/Pelagica-Demo/releases/download/v1.1.0/Pelagica-Field-Guide-1.1.mp4"><span lang="zh-CN">下载 1080p 原片</span><span lang="en">Download 1080p film</span> ↓</a></div>
+<section><span class="kicker">01　 /　 FIELD NOTES</span><h2><span lang="zh-CN">潜水时，留意这些细节</span><span lang="en">What to watch for</span></h2><div class="gallery"><article><a href="stills/reef.jpg"><img src="stills/reef.jpg" loading="lazy" width="1280" height="720" alt="浅礁里的距离 / At the reef"></a><h3><span lang="zh-CN">浅礁里的距离</span><span lang="en">At the reef</span></h3><p><span lang="zh-CN">慢慢游向鲸鲨，看它怎样绕开你。停下来屏住呼吸，再松开空格，观察长尾鲨对气泡的反应。</span><span lang="en">Approach a whale shark slowly and watch it turn aside. Stay still, hold Space, then release it to see how a thresher responds to your bubbles.</span></p></article>
+<article><a href="stills/turtle.jpg"><img src="stills/turtle.jpg" loading="lazy" width="1280" height="720" alt="海龟的一口气 / One breath at the surface"></a><h3><span lang="zh-CN">海龟的一口气</span><span lang="en">One breath at the surface</span></h3><p><span lang="zh-CN">游动会消耗海龟的氧气储备。它会提前上浮，把鼻孔伸出水面，吸气后再下潜。</span><span lang="en">A turtle spends oxygen as it swims. It starts ascending before its reserve runs out, raises its nostrils above water and dives again.</span></p></article>
+<article><a href="stills/hunt.jpg"><img src="stills/hunt.jpg" loading="lazy" width="1280" height="720" alt="看清尾尖的轨迹 / Follow the tail tip"></a><h3><span lang="zh-CN">看清尾尖的轨迹</span><span lang="en">Follow the tail tip</span></h3><p><span lang="zh-CN">观察长尾鲨怎样冲向 350 条沙丁鱼组成的小鱼群。长尾从头顶扫过，也可能向侧面出击。一次扑空，鱼群就有机会重新聚拢。</span><span lang="en">Watch a thresher approach a group of 350 sardines. Its tail can sweep over its head or sideways. A missed strike gives the fish time to regroup.</span></p></article>
+<article><a href="stills/pair.jpg"><img src="stills/pair.jpg" loading="lazy" width="1280" height="720" alt="两条鲨鱼的选择 / Two independent hunters"></a><h3><span lang="zh-CN">两条鲨鱼的选择</span><span lang="en">Two independent hunters</span></h3><p><span lang="zh-CN">每条鲨鱼都有自己的饥饿值。出击前，它会检查前方有没有鱼。另一条鲨鱼刚得手时，它会退回侧翼。</span><span lang="en">Each shark has its own hunger level. It checks for fish ahead before striking and moves to the flank when the other hunter has just scored a hit.</span></p></article>
+<article><a href="stills/diver.jpg"><img src="stills/diver.jpg" loading="lazy" width="1280" height="720" alt="游进鱼群中央 / Inside the shoal"></a><h3><span lang="zh-CN">游进鱼群中央</span><span lang="en">Inside the shoal</span></h3><p><span lang="zh-CN">按 4 进入大鱼群。不同高度的鱼从身边绕过，远处的长尾鲨会暂时退开。</span><span lang="en">Press 4 to enter the shoal. Fish flow above and below you as the sharks keep their distance.</span></p></article>
+<article><a href="stills/manta.jpg"><img src="stills/manta.jpg" loading="lazy" width="1280" height="720" alt="为什么不停绕圈？ / Why keep circling?"></a><h3><span lang="zh-CN">为什么不停绕圈？</span><span lang="en">Why keep circling?</span></h3><p><span lang="zh-CN">一只蝠鲼翻跟头，可以反复游过食物密集的地方。许多蝠鲼沿同一方向绕圈，就形成了旋涡进食的场面。</span><span lang="en">A somersault takes a ray back through a patch of food. When many rays circle in one direction, look for the spiral of cyclone feeding.</span></p></article>
+<article><a href="stills/shoal.jpg"><img src="stills/shoal.jpg" loading="lazy" width="1280" height="720" alt="鱼群怎样让路 / Making way"></a><h3><span lang="zh-CN">鱼群怎样让路</span><span lang="en">Making way</span></h3><p><span lang="zh-CN">鲨鱼突进时，前排的小鱼先转向。后面的鱼跟着改变方向，鱼群从两侧分开，又在后方汇合。</span><span lang="en">Fish nearest the charge turn first. Their neighbours follow, parting around the shark and closing the gap behind it.</span></p></article>
+<article><a href="stills/exhibit.jpg"><img src="stills/exhibit.jpg" loading="lazy" width="1280" height="720" alt="把发现带回影展 / A gallery of discoveries"></a><h3><span lang="zh-CN">把发现带回影展</span><span lang="en">A gallery of discoveries</span></h3><p><span lang="zh-CN">按下快门时，游戏会记录当时的物种和动作。最多拍 15 张。结束潜水后，选择缩略图回看照片。</span><span lang="en">The shutter records the species and behaviour at that moment. Take up to 15 photos, then select a thumbnail to revisit your observations.</span></p></article></div></section>
+<section class="tech"><div><span class="kicker">02　 /　 GPU BOIDS</span><h2><span lang="zh-CN">两万条鱼怎么一起转弯？</span><span lang="en">How do 20,000 fish turn together?</span></h2></div><div>
+<p><span lang="zh-CN">每条鱼根据附近同伴的位置和游速决定往哪游。太近就让开，离群就靠拢，也会跟着身边的鱼转向。一条鱼突然加速时，逃逸反应能沿着鱼群传开。</span><span lang="en">Each fish steers away from close neighbours, follows nearby headings and moves back towards the group. A burst of speed can send a wave of turns through the shoal.</span></p>
+<p><span lang="zh-CN">Unity 计算着色器把水域划成三维网格。每条鱼只查自己和相邻的 26 个格子，每格最多取 64 个候选。GPU 按距离选择三档模型细节，批量绘制鱼群。</span><span lang="en">A Unity compute shader partitions the water into a 3D grid. Each fish checks its own cell and 26 adjoining cells, sampling up to 64 candidates per cell. GPU indirect instancing draws three levels of detail.</span></p>
+<p><span lang="zh-CN">每条鱼都有固定编号。CPU 异步读取位置和速度，判断鲨尾有没有击中目标。拍照时，另一次绘制会检查哪些生物真的出现在镜头里。</span><span lang="en">Stable fish IDs and asynchronous GPU readback let the CPU check tail strikes. A separate visibility pass identifies animals in the photograph.</span></p>
+</div></section>
+<section class="tech"><div><span class="kicker">03　 /　 WINDOWS x64</span><h2><span lang="zh-CN">开始一次十分钟的潜水</span><span lang="en">Take a ten-minute dive</span></h2></div><div>
+<p><span lang="zh-CN">解压整个 ZIP，运行 Pelagica.exe。使用键盘和鼠标，无需头显。按 1–6 切换观察点，按住空格屏息，松开呼气。鼠标左键拍照，Tab 翻看相册，Esc 提前结束潜水。</span><span lang="en">Extract the entire ZIP and run Pelagica.exe. No headset required. Press 1–6 for dive sites, hold Space to hold your breath and release to exhale. Left-click to take photos, Tab for the album and Esc to finish early.</span></p>
+<p><span lang="zh-CN">本作从 VR 毕业项目改编。双鲨配合与时间尺度是为观察而简化的模拟。影片使用了慢动作及专门的水线镜头。</span><span lang="en">Adapted from a VR graduation project. Hunting coordination and time are simplified for observation. The film includes slow motion and a custom waterline shot.</span></p>
+</div></section>
+</main>
+<footer><span>PELAGICA 1.1　 /　BrouseLee</span><a href="https://github.com/BrouseLee/Pelagica-Demo/releases/tag/v1.1.0"><span lang="zh-CN">配置要求与全部按键</span><span lang="en">System requirements and controls</span> ↗</a></footer>
+<script>
+const v=document.querySelector('video'),buttons=[...document.querySelectorAll('aside button')];
+function language(en){
+ document.documentElement.lang=en?'en':'zh-CN';
+ document.querySelector('#zh').setAttribute('aria-pressed',!en);
+ document.querySelector('#en').setAttribute('aria-pressed',en);
+ if(v.textTracks[0])v.textTracks[0].mode=en?'showing':'disabled'
+}
+document.querySelector('#en').onclick=()=>language(true);
+document.querySelector('#zh').onclick=()=>language(false);
+language(location.search.includes('en')||(!location.search.includes('zh')&&!navigator.language.startsWith('zh')));
+function mark(){let i=buttons.filter(b=>+b.dataset.t<=v.currentTime+.05).length-1;buttons.forEach((b,j)=>b.classList.toggle('active',i===j))}
+buttons.forEach(b=>b.onclick=()=>{v.currentTime=+b.dataset.t;v.play().catch(()=>{});if(innerWidth<950)v.scrollIntoView({block:'center'})});
+v.ontimeupdate=mark;mark();
+</script></body></html>
