@@ -2,14 +2,14 @@
 
 # Pelagica · 远洋观察手册
 
-**[▶ 在线观看 · Watch the film](https://brouselee.github.io/Pelagica-Demo/?zh)**　 ·　 **[English player & subtitles](https://brouselee.github.io/Pelagica-Demo/?en)**　 ·　 **[Windows x64 试玩 · Play](https://github.com/BrouseLee/Pelagica-Demo/releases/download/v1.1.0/Pelagica-Windows-x64-1.1.zip)**
+**[▶ 在线观看 · Watch the film](https://brouselee.github.io/Pelagica-Demo/?zh)**　 ·　 **[Watch in English](https://brouselee.github.io/Pelagica-Demo/?en)**　 ·　 **[Windows x64 试玩 · Play](https://github.com/BrouseLee/Pelagica-Demo/releases/download/v1.2.0/Pelagica-Windows-x64-1.2.zip)**
 
 [![跟随长尾鲨进入沙丁鱼群，点击播放影片 · Click to watch Pelagica](docs/stills/shoal.jpg)](https://brouselee.github.io/Pelagica-Demo/)
 
-*点击封面，直接在浏览器播放。可按章节跳转，选择 English 开启英文字幕。*  
-*Click the cover to watch in your browser. Pick a chapter or switch to English for subtitles.*
+*点击封面，直接在浏览器播放。中英文各有一部完整影片，切换语言时保留播放进度。*  
+*Click the cover to watch in your browser. Switch between the Chinese and English films without losing your place.*
 
-**02:15**　 ·　 Unity 6　 ·　 [1080p 原片 / Download](https://github.com/BrouseLee/Pelagica-Demo/releases/download/v1.1.0/Pelagica-Field-Guide-1.1.mp4)　 ·　 [操作说明 / Controls](https://github.com/BrouseLee/Pelagica-Demo/releases/latest)
+**02:15**　 ·　 Unity 6　 ·　 [1080p 中文下载](https://github.com/BrouseLee/Pelagica-Demo/releases/download/v1.2.0/Pelagica-ZH.mp4) · [1080p English film](https://github.com/BrouseLee/Pelagica-Demo/releases/download/v1.2.0/Pelagica-EN.mp4)　 ·　 [操作说明 / Controls](https://github.com/BrouseLee/Pelagica-Demo/releases/latest)
 
 </div>
 
@@ -48,7 +48,7 @@ Will a trail of bubbles send a thresher shark away? Why does a turtle barely bre
 
 ## 带回一组照片 · Your dive exhibition
 
-![游戏影展，照片左侧展示，右侧显示物种与行为说明](docs/stills/exhibit.jpg)
+![游戏影展，照片左侧展示，右侧显示物种与行为说明](docs/stills/exhibit-zh.jpg)
 
 快门会记录画面中可见的物种和当时的行为。最多拍 15 张，按 **Tab** 回看，潜水结束后进入影展。物种名保留中英文，说明只显示所选语言。照片仅保留到本次体验结束。
 
@@ -56,9 +56,9 @@ Photographs record the visible subject and its behaviour at that moment. Take up
 
 ## 开始体验 · Getting started
 
-完整解压 [Windows 试玩包](https://github.com/BrouseLee/Pelagica-Demo/releases/download/v1.1.0/Pelagica-Windows-x64-1.1.zip)，运行 **Pelagica.exe**。按 **1–6** 切换观察点，**WASD** 游动，**Q / E** 下潜或上浮，**空格** 屏息，**鼠标左键** 拍照，**Esc** 暂停或结束。无需头显、Unity 或 Blender。
+完整解压 [Windows 试玩包](https://github.com/BrouseLee/Pelagica-Demo/releases/download/v1.2.0/Pelagica-Windows-x64-1.2.zip)，运行 **Pelagica.exe**。按 **1–6** 切换观察点，**WASD** 游动，**Q / E** 下潜或上浮，**空格** 屏息，**鼠标左键** 拍照，**Esc** 暂停或结束，**L** 切换语言。无需头显、Unity 或 Blender。
 
-Extract the full ZIP and run **Pelagica.exe**. Use **1–6** for dive sites, **WASD** to swim, **Q / E** to descend or ascend, **Space** to hold your breath, **left click** for photos and **Esc** to pause or finish. No headset, Unity or Blender required.
+Extract the full ZIP and run **Pelagica.exe**. Use **1–6** for dive sites, **WASD** to swim, **Q / E** to descend or ascend, **Space** to hold your breath, **left click** for photos and **Esc** to pause or finish. Use **L** to change the language. No headset, Unity or Blender required.
 
 > 这是科普模拟。双鲨配合和时间尺度经过简化。影片包含慢动作、跟拍和专门的水线镜头。浏览器可观看影片，互动试玩需要 Windows x64 和支持计算着色器的显卡。  
 > This educational simulation simplifies hunting coordination and time. The film includes slow motion, tracking shots and a custom waterline. Watch in a browser or play on Windows x64 with a compute-capable GPU.
